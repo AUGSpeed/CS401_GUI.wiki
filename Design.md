@@ -6,4 +6,4 @@ We never really made a mockup for this program. I (Michael) was in charge of cre
 
 ## Code Design
 
-(Insert UML diagram here)
+![UML](images/UML.png)
