@@ -13,3 +13,5 @@ AddressEntry - Stores an entire Entry of an Address using the Name and Address c
 AddressBook - This is where all of the Address Entries are stored, and the main structure used is a Vector. This is not the most efficient, as pointed out by the previous Project 1, but we did not have enough time to change this fact. Searching takes O(n) time, as well as O(n log(n)) for displaying.
 
 ## Scrum Board
+
+![Scrum](images/Capture6.PNG)
